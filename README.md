@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Siddharth Dhyani
 
-<!--
-**Kirmada121/Kirmada121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a third-year B.Tech student at Graphic Era Hill University. I work with Java, C, and SQL, and I like applying data structures and algorithms to practical problems. I’m looking for a software development internship.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Tourism Route Optimizer](https://github.com/Kirmada121/Tourism_Website)
+
+A Java and Spring Boot web app that uses Dijkstra’s algorithm to plan routes between tourist locations. It models roads as a weighted graph and compares routes based on distance and simulated traffic.
+
+**Stack:** Java 17, Spring Boot, MySQL, Maven, HTML, CSS, JavaScript.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/siddharth-dhyani-1a603334a/)
